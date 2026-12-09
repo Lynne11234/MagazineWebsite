@@ -1,0 +1,10 @@
+{
+  "description": "Explore an interactive digital archive of Vietnamese banknotes through history, presented in a magazine-inspired design for collectors and history enthusiasts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
